@@ -58,4 +58,5 @@ To build the server yourself: `cd server` then `gradlew.bat jar -PjarFilename=Lu
 ## Notes
 
 - The server and the client patch only work with **7.0.0**. A different game version will not connect.
-- The pack contains HoYoverse game data, so keep this repository **private**.
+- The release pack contains game data extracted from Genshin Impact, which belongs to HoYoverse. It is shared
+  for private-server research and personal use only.
