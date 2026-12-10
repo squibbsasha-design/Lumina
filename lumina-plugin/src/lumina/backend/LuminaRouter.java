@@ -248,12 +248,16 @@ public class LuminaRouter implements Router {
 
     @Override
     public void applyRoutes(Javalin javalin) {
-        javalin.get("/lumina/quests", ctx -> { if (requireLoopback(ctx)) quests(ctx); });
-        javalin.get("/lumina/grant", ctx -> { if (requireLoopback(ctx)) grant(ctx); });
-        javalin.get("/lumina/control", ctx -> { if (requireLoopback(ctx)) control(ctx); });
-        javalin.get("/lumina/account", ctx -> { if (requireLoopback(ctx)) account(ctx); });
-        javalin.get("/lumina/players", ctx -> { if (requireLoopback(ctx)) players(ctx); });
-        javalin.get("/lumina/places", ctx -> { if (requireLoopback(ctx)) places(ctx); });
+        // Website accounts (sign up / sign in / sign out / who am I).
+        LuminaAuth.applyRoutes(javalin, LuminaRouter::requireLoopback);
+        // Every other call needs a signed-in website account and acts on that account's own
+        // character (LuminaAuth.uid). Listing or looking up other accounts is admin-only.
+        javalin.get("/lumina/quests", ctx -> { if (requireLoopback(ctx) && LuminaAuth.require(ctx)) quests(ctx); });
+        javalin.get("/lumina/grant", ctx -> { if (requireLoopback(ctx) && LuminaAuth.require(ctx)) grant(ctx); });
+        javalin.get("/lumina/control", ctx -> { if (requireLoopback(ctx) && LuminaAuth.require(ctx)) control(ctx); });
+        javalin.get("/lumina/account", ctx -> { if (requireLoopback(ctx) && LuminaAuth.requireAdmin(ctx)) account(ctx); });
+        javalin.get("/lumina/players", ctx -> { if (requireLoopback(ctx) && LuminaAuth.requireAdmin(ctx)) players(ctx); });
+        javalin.get("/lumina/places", ctx -> { if (requireLoopback(ctx) && LuminaAuth.require(ctx)) places(ctx); });
     }
 
     /**
@@ -347,7 +351,7 @@ public class LuminaRouter implements Router {
     private void account(Context ctx) {
         Map<String, Object> res = new HashMap<>();
         try {
-            String uidStr = ctx.queryParam("uid");
+            String uidStr = LuminaAuth.uid(ctx);
             if (uidStr == null || uidStr.isEmpty()) {
                 List<Map<String, Object>> list = new ArrayList<>();
                 for (var a : DatabaseManager.getAccountDatastore().find(emu.grasscutter.game.Account.class)) {
@@ -382,7 +386,7 @@ public class LuminaRouter implements Router {
     private void quests(Context ctx) {
         Map<String, Object> res = new HashMap<>();
         try {
-            String uidStr = ctx.queryParam("uid");
+            String uidStr = LuminaAuth.uid(ctx);
             Grasscutter.getLogger().info("[Lumina] /quests uid={}", uidStr);
             Player p = getPlayer(uidStr);
             if (p == null) {
@@ -412,7 +416,7 @@ public class LuminaRouter implements Router {
     private void grant(Context ctx) {
         Map<String, Object> res = new HashMap<>();
         try {
-            String uidStr = ctx.queryParam("uid");
+            String uidStr = LuminaAuth.uid(ctx);
             String type = ctx.queryParam("type");
             String idStr = ctx.queryParam("id");
             String countStr = ctx.queryParam("count");
@@ -458,8 +462,15 @@ public class LuminaRouter implements Router {
     private void control(Context ctx) {
         Map<String, Object> res = new HashMap<>();
         try {
-            String uidStr = ctx.queryParam("uid");
+            String uidStr = LuminaAuth.uid(ctx);
             String action = ctx.queryParam("action");
+            if ("relink".equals(action) && !LuminaAuth.isAdmin(ctx)) {
+                var denied = new HashMap<String, Object>();
+                denied.put("ok", false);
+                denied.put("error", "Admins only");
+                ctx.status(403).json(denied);
+                return;
+            }
             Grasscutter.getLogger().info("[Lumina] /control uid={} action={}", uidStr, action);
             Player p = getPlayer(uidStr);
             if (p == null) {
@@ -1190,7 +1201,7 @@ public class LuminaRouter implements Router {
                     //   &content=Some text
                     //   &sender=Server
                     //   &items=201:1000,102:5:90    itemId:count[:level], comma separated
-                    String to = ctx.queryParam("to");
+                    String to = LuminaAuth.isAdmin(ctx) ? ctx.queryParam("to") : LuminaAuth.uid(ctx);
                     if (to == null || to.isBlank()) to = uidStr;
 
                     String title = ctx.queryParam("title");
