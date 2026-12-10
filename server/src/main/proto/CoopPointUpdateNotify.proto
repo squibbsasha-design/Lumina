@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "CoopPointUpdateNotifyOuterClass";
+
+import "CoopPoint.proto";
+
+// CmdId: 27044
+message CoopPointUpdateNotify {
+	CoopPoint coop_point = 9;
+}

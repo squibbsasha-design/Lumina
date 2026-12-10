@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SaveMainCoopRspOuterClass";
+
+// CmdId: 29239
+message SaveMainCoopRsp {
+	uint32 id = 1;
+	repeated uint32 save_point_id_list = 9;
+	int32 retcode = 13;
+}

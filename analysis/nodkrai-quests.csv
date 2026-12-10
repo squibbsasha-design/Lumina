@@ -1,0 +1,68 @@
+﻿kind,chapter_id,main_quest_id,title (blank = no English text),steps,first_step,start_command
+Archon,1600,6000,Where the Moon Rises,33,600020,/quest add 600020
+Archon,1600,6001,Reunion Beneath the Moonlight,47,600101,/quest add 600101
+Archon,1600,6002,In the Shadows of Night,49,600201,/quest add 600201
+Archon,1601,6007,Fulminations and Undercurrents,28,600717,/quest add 600717
+Archon,1601,6008,The Dark Side of Memory,3,600801,/quest add 600801
+Archon,1601,6009,"One There Was, Who Hunted the Moon",20,600901,/quest add 600901
+Archon,1601,6010,The Ashen-White Order Burns,18,601001,/quest add 601001
+Archon,1601,6011,Rest Beyond Reach,14,601101,/quest add 601101
+Archon,1602,6004,Flamelets,13,600401,/quest add 600401
+Archon,1602,6005,Smoldering,17,600501,/quest add 600501
+Archon,1602,6006,Searing,27,600601,/quest add 600601
+Archon,1603,6012,Hidden in the Shadows,12,601201,/quest add 601201
+Archon,1603,6013,Special Operation,18,601318,/quest add 601318
+Archon,1603,6014,Everlasting As the Moon,29,601401,/quest add 601401
+Archon,1604,6018,All Is Foretold,54,601801,/quest add 601801
+Archon,1604,6019,Dance of Death: Serpent and Scorpion,24,601917,/quest add 601917
+Archon,1604,6020,Echoes of Fate,25,602018,/quest add 602018
+Archon,1605,6025,In the Shifting Light of the Moon,15,602501,/quest add 602501
+Archon,1605,6026,Ripples That Will Never Reach,38,602601,/quest add 602601
+Archon,1606,6024,Where Does Her Name Rest?,14,602401,/quest add 602401
+Archon,1606,6027,The Night the Moon Returns Home,30,602711,/quest add 602711
+Archon,1606,6028,Return to the Moon,5,602801,/quest add 602801
+Archon,1607,6003,Moonless Night,13,600312,/quest add 600312
+Archon,1607,6022,Where Our Space and Time Intersect,46,602201,/quest add 602201
+Archon,1607,6023,Tracing the Footsteps of the Past,53,602342,/quest add 602342
+Archon,1608,6015,The First Sliver of Moonlight,21,601501,/quest add 601501
+Archon,1608,6016,Descending Moon,33,601601,/quest add 601601
+Archon,1608,6017,Welkin Moon's Homecoming,20,601712,/quest add 601712
+Archon,1609,3034,Where Flowers Awaken,13,303401,/quest add 303401
+Archon,1609,3035,A Divergence Leading to Oneself,35,303501,/quest add 303501
+Archon,1609,3036,Ancient Shadows Re-Emerge,17,303601,/quest add 303601
+Archon,1611,6034,Darkness Looming,25,603402,/quest add 603402
+Archon,1611,6035,A Tower Unto Wisdom and Folly,27,603509,/quest add 603509
+Archon,1611,6036,Truth Amongst the Pages of Purana,37,603611,/quest add 603611
+Archon,1611,6038,Your Past Is Like a Garden,12,603801,/quest add 603801
+World,,76065,,2,7606501,/quest add 7606501
+World,,76066,,7,7606601,/quest add 7606601
+World,,76070,,10,7607002,/quest add 7607002
+World,,76158,,4,7615804,/quest add 7615804
+World,,76177,Beneath the Lunar Sea,7,7617702,/quest add 7617702
+World,,76179,,3,7617901,/quest add 7617901
+World,,76180,Where the White Dove Rests,4,7618002,/quest add 7618002
+World,,76182,A Garden Gathering,4,7618201,/quest add 7618201
+World,,76183,Fire and Ice,4,7618301,/quest add 7618301
+World,,76184,Just Like Old Times,4,7618401,/quest add 7618401
+World,,76185,Cat and Cog,4,7618501,/quest add 7618501
+World,,76186,A Small Overture,4,7618601,/quest add 7618601
+World,,76187,Tea or Bulle Fruit?,4,7618701,/quest add 7618701
+World,,76208,(test)Hidden$HIDDEN,1,7620801,/quest add 7620801
+World,,76219,,3,7621901,/quest add 7621901
+World,,76220,Tea Party Re-Invitation: Arlecchino,3,7622001,/quest add 7622001
+World,,76224,,2,7622401,/quest add 7622401
+World,,76229,,1,7622901,/quest add 7622901
+World,,76230,,1,7623001,/quest add 7623001
+World,,76231,,2,7623101,/quest add 7623101
+World,,76684,"Flower, Feathers, and Bullets",1,7668401,/quest add 7668401
+World,10199,76127,Pioneers,29,7612729,/quest add 7612729
+World,10228,76143,Project Moongazer,21,7614312,/quest add 7614312
+Event,10236,40237,,10,4023701,/quest add 4023701
+Event,10261,40203,,17,4020301,/quest add 4020301
+Event,10262,40205,,9,4020505,/quest add 4020505
+Event,10263,40206,,16,4020612,/quest add 4020612
+World,10264,40207,,2,4020701,/quest add 4020701
+Story,2068,16000,,20,1600001,/quest add 1600001
+Story,2087,16010,,38,1601001,/quest add 1601001
+Story,2089,16018,The Championship Begins,10,1601801,/quest add 1601801
+Story,2089,16019,Twice Upon a Gaze,42,1601901,/quest add 1601901

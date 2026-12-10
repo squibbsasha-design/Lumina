@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "TowerGetFloorStarRewardRspOuterClass";
+
+// Reply to TowerGetFloorStarRewardReq. Field numbers from the 7.0 dump (opcode 2921); the retcode
+// carries the same obfuscated identifier every other Rsp in the dump uses for it.
+message TowerGetFloorStarRewardRsp {
+	int32 retcode = 5;
+	uint32 floor_id = 12;
+}

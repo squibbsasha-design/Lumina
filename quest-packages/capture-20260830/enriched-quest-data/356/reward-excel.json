@@ -1,0 +1,49 @@
+[
+  {
+    "hcoin": 0,
+    "MEBGMPIJIDE": 0,
+    "NBNIDEOMGOD": 0,
+    "playerExp": 0,
+    "resin": 0,
+    "rewardId": 100356,
+    "rewardItemList": [
+      {
+        "itemCount": 250,
+        "itemId": 102
+      },
+      {
+        "itemCount": 0,
+        "itemId": 0
+      },
+      {
+        "itemCount": 1625,
+        "itemId": 202
+      },
+      {
+        "itemCount": 0,
+        "itemId": 0
+      },
+      {
+        "itemCount": 0,
+        "itemId": 0
+      },
+      {
+        "itemCount": 0,
+        "itemId": 0
+      },
+      {
+        "itemCount": 0,
+        "itemId": 0
+      },
+      {
+        "itemCount": 850,
+        "itemId": 101
+      },
+      {
+        "itemCount": 7,
+        "itemId": 104011
+      }
+    ],
+    "scoin": 0
+  }
+]

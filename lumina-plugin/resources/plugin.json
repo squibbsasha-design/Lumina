@@ -1,0 +1,8 @@
+{
+  "name": "Lumina",
+  "version": "1.1.0",
+  "description": "Lumina website command backend for LunaGC 7.0",
+  "author": "Lumina",
+  "mainClass": "lumina.backend.LuminaPlugin",
+  "api": 2
+}

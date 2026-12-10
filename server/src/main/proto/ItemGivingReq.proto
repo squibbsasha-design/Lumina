@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "ItemGivingReqOuterClass";
+
+import "ItemParam.proto";
+
+// The 7.0 client sends only what is being handed over - no giving id, no giving type. A
+// `uint32 giving_id = 10` used to be declared here; the 7.0 message has no such field, so it read
+// as 0 on every request and any lookup keyed on it missed. Which giving action this satisfies is
+// worked out server-side from the player's open actions - see HandlerItemGivingReq.
+message ItemGivingReq {
+	repeated ItemParam item_param_list = 6;
+	map<uint64, uint32> item_guid_count_map = 8;
+}

@@ -1,0 +1,41 @@
+{
+  "ACMCELNJBOI": false,
+  "activeMode": "PLAY_MODE_SINGLE",
+  "activityId": 0,
+  "BDFEIMKNJOO": [
+    {
+      "actionType": "NONE",
+      "id": 0
+    }
+  ],
+  "chapterId": 0,
+  "CPLFJDCHPJB": "QUEST_PAUSE_RES_DESTROY_NONE",
+  "descTextMapHash": 3459088143,
+  "DFLNMDFOEML": false,
+  "GFEJBFMDJKF": 0,
+  "id": 467,
+  "IIOLJKAHGMN": "",
+  "JDPGEHPMEND": 0,
+  "luaPath": "Actor/Quest/IQ467",
+  "mainQuestTag": "MAINQUEST_TAG_NONE",
+  "NBFONMEMCHM": false,
+  "PLGENLDOAIH": [],
+  "recommendLevel": 0,
+  "repeatable": false,
+  "resId": 0,
+  "rewardIdList": [
+    100467
+  ],
+  "series": 0,
+  "showRedPoint": true,
+  "showType": "QUEST_SHOW",
+  "specialShowCondIdList": [],
+  "specialShowQuestId": 0,
+  "specialShowRewardId": [],
+  "suggestTrackMainQuestList": [],
+  "suggestTrackOutOfOrder": false,
+  "taskID": 0,
+  "titleTextMapHash": 2621545049,
+  "type": "WQ",
+  "unlockDescTextMapHash": 3376393987
+}

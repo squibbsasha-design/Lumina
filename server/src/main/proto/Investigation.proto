@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "InvestigationOuterClass";
+
+// One chapter of the Adventurer Handbook. Field numbers taken from the 7.0 dump; the names are
+// ours, since only the numbers travel on the wire.
+message Investigation {
+	enum InvestigationState {
+		INVESTIGATION_STATE_INVALID = 0;
+		INVESTIGATION_STATE_IN_PROGRESS = 1;
+		INVESTIGATION_STATE_COMPLETE = 2;
+		INVESTIGATION_STATE_REWARD_TAKEN = 3;
+	}
+
+	uint32 total_progress = 2;
+	uint32 id = 6;
+	uint32 progress = 9;
+	InvestigationState state = 15;
+}

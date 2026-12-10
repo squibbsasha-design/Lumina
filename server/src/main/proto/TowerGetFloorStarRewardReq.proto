@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "TowerGetFloorStarRewardReqOuterClass";
+
+// Sent when the player claims a floor's star rewards in the Spiral Abyss.
+// Field number taken from the 7.0 dump (opcode 21604). The field is named there by the same
+// obfuscated identifier that TowerFloorRecord uses for its floor id, which LunaGC already reads
+// correctly at field 9 - so this is the floor being claimed, not a chamber or a schedule.
+message TowerGetFloorStarRewardReq {
+	uint32 floor_id = 3;
+}

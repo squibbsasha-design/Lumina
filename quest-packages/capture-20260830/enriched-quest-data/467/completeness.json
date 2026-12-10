@@ -1,0 +1,58 @@
+{
+  "normalizedQuestDefinition": true,
+  "mainQuestExcelRow": true,
+  "questExcelRows": 3,
+  "expectedSubQuestRows": 3,
+  "allSubQuestRowsPresent": true,
+  "referencedTalkIds": [
+    46701,
+    46702,
+    46703,
+    46708,
+    46709,
+    46710,
+    46711,
+    46712,
+    46713
+  ],
+  "talkRowsFound": [
+    46701,
+    46702,
+    46703,
+    46708,
+    46709,
+    46710,
+    46711,
+    46712,
+    46713
+  ],
+  "allTalkRowsPresent": true,
+  "referencedRewardIds": [
+    100467
+  ],
+  "rewardRowsFound": [
+    100467
+  ],
+  "allRewardRowsPresent": true,
+  "referencedTextMapHashes": 12,
+  "localizedEnglishHashesFound": 5,
+  "allEnglishTextHashesPresent": false,
+  "questTypesUsed": [
+    "QUEST_COND_PACK_HAVE_ITEM",
+    "QUEST_COND_STATE_EQUAL",
+    "QUEST_CONTENT_COMPLETE_ANY_TALK",
+    "QUEST_CONTENT_COMPLETE_TALK",
+    "QUEST_CONTENT_TRIGGER_FIRE"
+  ],
+  "missingServerHandlers": [],
+  "explicitSceneGroupIds": [],
+  "sceneScriptsFound": [],
+  "actorLuaPath": "Actor/Quest/IQ467",
+  "actorLuaIncluded": false,
+  "captureTimelineIncluded": true,
+  "notes": [
+    "Actor/Quest Lua and client performance/cutscene assets are not present in LunaGC's server resource tree.",
+    "Talk rows describe server talk entry points; full rendered dialogue/cutscene content remains client-side.",
+    "A data-complete quest can still fail at runtime when LunaGC lacks a referenced condition, content, exec, or scene-script handler."
+  ]
+}

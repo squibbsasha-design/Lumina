@@ -1,0 +1,43 @@
+{
+  "ACMCELNJBOI": false,
+  "activeMode": "PLAY_MODE_SINGLE",
+  "activityId": 0,
+  "BDFEIMKNJOO": [
+    {
+      "actionType": "NONE",
+      "id": 0
+    }
+  ],
+  "chapterId": 1001,
+  "CPLFJDCHPJB": "QUEST_PAUSE_RES_DESTROY_NONE",
+  "descTextMapHash": 70357895,
+  "DFLNMDFOEML": false,
+  "GFEJBFMDJKF": 0,
+  "id": 355,
+  "IIOLJKAHGMN": "",
+  "JDPGEHPMEND": 0,
+  "luaPath": "Actor/Quest/AQ355",
+  "mainQuestTag": "MAINQUEST_TAG_NONE",
+  "NBFONMEMCHM": false,
+  "PLGENLDOAIH": [],
+  "recommendLevel": 0,
+  "repeatable": false,
+  "resId": 1001,
+  "rewardIdList": [
+    100355
+  ],
+  "series": 1001,
+  "showRedPoint": false,
+  "showType": "QUEST_SHOW",
+  "specialShowCondIdList": [],
+  "specialShowQuestId": 0,
+  "specialShowRewardId": [],
+  "suggestTrackMainQuestList": [
+    354
+  ],
+  "suggestTrackOutOfOrder": false,
+  "taskID": 0,
+  "titleTextMapHash": 1760868089,
+  "type": "AQ",
+  "unlockDescTextMapHash": 1558350243
+}

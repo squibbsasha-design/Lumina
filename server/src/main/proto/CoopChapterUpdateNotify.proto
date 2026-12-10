@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "CoopChapterUpdateNotifyOuterClass";
+
+import "CoopChapter.proto";
+
+// CmdId: 8294
+message CoopChapterUpdateNotify {
+	repeated CoopChapter chapter_list = 10;
+}

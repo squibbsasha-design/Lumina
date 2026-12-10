@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "packageType": "capture-derived-quest-reference",
+  "gameVersion": "7.0.0",
+  "generatedAt": "2026-08-30T23:37:31.9051936+01:00",
+  "source": {
+    "capture": "genshin-live-20260830-225757.pcap",
+    "decodedLog": "genshin-live-20260830-225757.decoded-sanitized.txt"
+  },
+  "contents": {
+    "questEvents": "quest-events.jsonl",
+    "summary": "quest-summary.json",
+    "focusedParentQuests": "focused-parent-quests/",
+    "fieldMap": "observed-field-map.json",
+    "enrichedQuestData": "enriched-quest-data/",
+    "serverPatchNotes": "SERVER_PATCH.md",
+    "serverPatches": "server-patches/"
+  },
+  "counts": {
+    "questEvents": 316,
+    "focusedParentQuestBundles": 6,
+    "enrichedServerQuestBundles": 6
+  },
+  "limitations": [
+    "The enriched bundles include all matching static LunaGC quest, talk, reward, and available scene records; they are not a drop-in resource replacement because those source records already exist in the inspected server tree.",
+    "Does not contain Actor/Quest Lua, performance/cutscene content, voice audio, models, textures, or other absent client assets.",
+    "English localization is partial where the local TextMapEN table lacks a referenced hash.",
+    "Obfuscated fields are retained unless their meaning was strongly supported by observed packet context.",
+    "Events before the captured login handshake could not be decrypted."
+  ]
+}

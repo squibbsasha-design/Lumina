@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Observed meanings for obfuscated Genshin 7.0 protobuf fields. Treat non-high confidence entries as hypotheses.",
+  "fields": [
+    {
+      "field": "PHAIHFKNDDC",
+      "observedMeaning": "parentQuestId",
+      "confidence": "high",
+      "evidence": "Consistently matches known parent IDs in finished-parent, create-entity, and destroy-NPC quest packets."
+    },
+    {
+      "field": "NBJOBMMNGHD",
+      "observedMeaning": "questId",
+      "confidence": "high",
+      "evidence": "Matches child quest IDs inside parent updates and quest entity requests."
+    },
+    {
+      "field": "BPLKBFLIJJG",
+      "observedMeaning": "npcId",
+      "confidence": "high",
+      "evidence": "Appears as the target identifier in QuestDestroyNpcReq."
+    },
+    {
+      "field": "EMPJGNMCLBE",
+      "observedMeaning": "childQuestStateList",
+      "confidence": "medium",
+      "evidence": "Contains repeated quest ID and numeric state pairs inside parent quest updates."
+    },
+    {
+      "field": "ELKAJDDFBOC",
+      "observedMeaning": "questState",
+      "confidence": "high",
+      "evidence": "Paired with child quest IDs and uses the same observed state values as named quest-list updates."
+    },
+    {
+      "field": "MAJLGGLAECC",
+      "observedMeaning": "questOrContentEntryId",
+      "confidence": "medium",
+      "evidence": "Matches the active quest ID in AddQuestContentProgressReq for captured quest 2050702."
+    },
+    {
+      "field": "DHJMPKFFDFI",
+      "observedMeaning": "progressAmount",
+      "confidence": "medium",
+      "evidence": "Small numeric value accompanying content-progress requests."
+    },
+    {
+      "field": "HIALAIHGMLA",
+      "observedMeaning": "contentType",
+      "confidence": "low",
+      "evidence": "Stable numeric discriminator accompanying content-progress requests."
+    },
+    {
+      "field": "CINJJLDPOKM",
+      "observedMeaning": "position",
+      "confidence": "high",
+      "evidence": "Contains the three world-coordinate fields used by entity and movement packets."
+    },
+    {
+      "field": "ICGMOPLHCHM",
+      "observedMeaning": "x",
+      "confidence": "high",
+      "evidence": "First component of observed world positions."
+    },
+    {
+      "field": "HOCKJLMNBHL",
+      "observedMeaning": "y",
+      "confidence": "high",
+      "evidence": "Second component of observed world positions and the populated rotation component in quest entity data."
+    },
+    {
+      "field": "FDOEGJHIBDG",
+      "observedMeaning": "z",
+      "confidence": "high",
+      "evidence": "Third component of observed world positions."
+    },
+    {
+      "field": "PMBOJFFJAOK",
+      "observedMeaning": "rotation",
+      "confidence": "high",
+      "evidence": "Vector-shaped field paired with entity positions and populated with a heading value."
+    }
+  ]
+}

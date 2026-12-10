@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PushTipsChangeNotifyOuterClass";
+
+import "PushTipsData.proto";
+
+// CmdId: 27921
+message PushTipsChangeNotify {
+	repeated PushTipsData push_tips_data_list = 4;
+	repeated uint32 LMFMEHADOGK = 11;
+}

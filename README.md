@@ -21,6 +21,23 @@ Open it with [7-Zip](https://www.7-zip.org/). The game client is **not** include
 Left out on purpose: the game client, all logs and packet captures, account data, old test builds of the
 server jar, and the Ghidra reverse-engineering tool (free from ghidra-sre.org).
 
+## What's in this repository
+
+The code and notes, browsable here. Game data and built jars are only in the release.
+
+| Folder | What it is |
+| --- | --- |
+| `server/` | LunaGC 7.0 server source (`src/main`), Gradle build, `config.json`, `data/`, deployment scripts |
+| `launchers/` | `start-server.bat`, `launch-game.bat`, `play-lumina.bat` (they live next to the server folder) |
+| `lumina-plugin/` | Lumina server plugin source |
+| `client-patch/login-fix/` | Rust source of the client login patch (`cargo +nightly build --release` gives `ext.dll` = `Astrolabe-7.0.dll`) |
+| `client-patch/animegamepatch/` | The upstream patch it was based on |
+| `analysis/`, `notes/` | Research notes, quest/opcode tables, Ghidra scripts and analysis scripts |
+| `quest-packages/`, `tools/` | Quest data exports and helper scripts |
+
+To build the server yourself: `cd server` then `gradlew.bat jar -PjarFilename=LunaGC-7.0.0 -PskipHandbook=1`
+(it also regenerates the protocol classes). It needs the `resources\` folder from the release next to it to run.
+
 ## Setup
 
 1. **Requirements**

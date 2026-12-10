@@ -1,0 +1,830 @@
+[
+  {
+    "checkActionAfter": false,
+    "crowdLOD0List": [],
+    "decoratorID": 0,
+    "disableTalkReview": false,
+    "dontBlockDaily": false,
+    "enableCameraDisplacement": false,
+    "extraLoadMarkId": [],
+    "finishExec": [
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      },
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      }
+    ],
+    "forceNpcNotDestroy": false,
+    "heroRuleId": 0,
+    "ignoreDragonTalkRule": false,
+    "linkBehaviorGrpId": 0,
+    "loadType": "TALK_NORMAL_QUEST",
+    "lockGameTime": false,
+    "lowPriority": false,
+    "newTalkFinishTime": false,
+    "onlyQuestNpc": false,
+    "participantId": [],
+    "prePerformCfg": "",
+    "questIdleTalk": false,
+    "randomTalkPos": 0,
+    "randomTalkPriorityList": [],
+    "removeDuplicatedRandomTalk": false,
+    "stayFreeStyle": false,
+    "talkMarkHideList": [],
+    "talkMarkType": "TALK_MARK_NONE",
+    "activeMode": "PLAY_MODE_SINGLE",
+    "beginCond": [
+      {
+        "param": [
+          "46702",
+          "2",
+          ""
+        ],
+        "type": "QUEST_COND_STATE_EQUAL"
+      },
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      }
+    ],
+    "beginCondComb": "LOGIC_NONE",
+    "beginWay": "TALK_BEGIN_MANUAL",
+    "heroTalk": "TALK_HERO_LOCAL",
+    "id": 46701,
+    "initDialog": 4670101,
+    "nextRandomTalks": [],
+    "nextTalks": [],
+    "npcId": [
+      1479
+    ],
+    "performCfg": "QuestDialogue/WQ/Mengde_467/Q46701",
+    "priority": 5,
+    "questId": 467,
+    "showRandomTalkCount": 0
+  },
+  {
+    "checkActionAfter": false,
+    "crowdLOD0List": [],
+    "decoratorID": 0,
+    "disableTalkReview": false,
+    "dontBlockDaily": false,
+    "enableCameraDisplacement": false,
+    "extraLoadMarkId": [],
+    "finishExec": [
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      },
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      }
+    ],
+    "forceNpcNotDestroy": false,
+    "heroRuleId": 0,
+    "ignoreDragonTalkRule": false,
+    "linkBehaviorGrpId": 0,
+    "loadType": "TALK_NORMAL_QUEST",
+    "lockGameTime": false,
+    "lowPriority": false,
+    "newTalkFinishTime": false,
+    "onlyQuestNpc": false,
+    "participantId": [],
+    "prePerformCfg": "",
+    "questIdleTalk": false,
+    "randomTalkPos": 0,
+    "randomTalkPriorityList": [],
+    "removeDuplicatedRandomTalk": false,
+    "stayFreeStyle": false,
+    "talkMarkHideList": [],
+    "talkMarkType": "TALK_MARK_NONE",
+    "activeMode": "PLAY_MODE_SINGLE",
+    "beginCond": [
+      {
+        "param": [
+          "46703",
+          "2",
+          ""
+        ],
+        "type": "QUEST_COND_STATE_EQUAL"
+      },
+      {
+        "param": [
+          "100011",
+          "1",
+          ""
+        ],
+        "type": "QUEST_COND_PACK_HAVE_ITEM"
+      },
+      {
+        "param": [
+          "100064",
+          "1"
+        ],
+        "type": "QUEST_COND_PACK_HAVE_ITEM"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      }
+    ],
+    "beginCondComb": "LOGIC_AND",
+    "beginWay": "TALK_BEGIN_MANUAL",
+    "heroTalk": "TALK_HERO_LOCAL",
+    "id": 46702,
+    "initDialog": 4670201,
+    "nextRandomTalks": [],
+    "nextTalks": [],
+    "npcId": [
+      1479
+    ],
+    "performCfg": "",
+    "priority": 4,
+    "questId": 467,
+    "showRandomTalkCount": 0
+  },
+  {
+    "checkActionAfter": false,
+    "crowdLOD0List": [],
+    "decoratorID": 0,
+    "disableTalkReview": false,
+    "dontBlockDaily": false,
+    "enableCameraDisplacement": false,
+    "extraLoadMarkId": [],
+    "finishExec": [
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      },
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      }
+    ],
+    "forceNpcNotDestroy": false,
+    "heroRuleId": 0,
+    "ignoreDragonTalkRule": false,
+    "linkBehaviorGrpId": 0,
+    "loadType": "TALK_NORMAL_QUEST",
+    "lockGameTime": false,
+    "lowPriority": false,
+    "newTalkFinishTime": false,
+    "onlyQuestNpc": false,
+    "participantId": [],
+    "prePerformCfg": "",
+    "questIdleTalk": false,
+    "randomTalkPos": 0,
+    "randomTalkPriorityList": [],
+    "removeDuplicatedRandomTalk": false,
+    "stayFreeStyle": false,
+    "talkMarkHideList": [],
+    "talkMarkType": "TALK_MARK_NONE",
+    "activeMode": "PLAY_MODE_SINGLE",
+    "beginCond": [
+      {
+        "param": [
+          "46703",
+          "2",
+          ""
+        ],
+        "type": "QUEST_COND_STATE_EQUAL"
+      },
+      {
+        "param": [
+          "108011",
+          "1",
+          ""
+        ],
+        "type": "QUEST_COND_PACK_HAVE_ITEM"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      }
+    ],
+    "beginCondComb": "LOGIC_AND",
+    "beginWay": "TALK_BEGIN_MANUAL",
+    "heroTalk": "TALK_HERO_LOCAL",
+    "id": 46703,
+    "initDialog": 4670301,
+    "nextRandomTalks": [],
+    "nextTalks": [],
+    "npcId": [
+      1479
+    ],
+    "performCfg": "QuestDialogue/WQ/Mengde_467/Q46703",
+    "priority": 5,
+    "questId": 467,
+    "showRandomTalkCount": 0
+  },
+  {
+    "checkActionAfter": false,
+    "crowdLOD0List": [],
+    "decoratorID": 0,
+    "disableTalkReview": false,
+    "dontBlockDaily": false,
+    "enableCameraDisplacement": false,
+    "extraLoadMarkId": [],
+    "finishExec": [
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      },
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      }
+    ],
+    "forceNpcNotDestroy": false,
+    "heroRuleId": 0,
+    "ignoreDragonTalkRule": false,
+    "linkBehaviorGrpId": 0,
+    "loadType": "TALK_NORMAL_QUEST",
+    "lockGameTime": false,
+    "lowPriority": false,
+    "newTalkFinishTime": false,
+    "onlyQuestNpc": false,
+    "participantId": [],
+    "prePerformCfg": "",
+    "questIdleTalk": false,
+    "randomTalkPos": 0,
+    "randomTalkPriorityList": [],
+    "removeDuplicatedRandomTalk": false,
+    "stayFreeStyle": false,
+    "talkMarkHideList": [],
+    "talkMarkType": "TALK_MARK_NONE",
+    "activeMode": "PLAY_MODE_SINGLE",
+    "beginCond": [
+      {
+        "param": [
+          "46703",
+          "2",
+          ""
+        ],
+        "type": "QUEST_COND_STATE_EQUAL"
+      },
+      {
+        "param": [
+          "108012",
+          "1",
+          ""
+        ],
+        "type": "QUEST_COND_PACK_HAVE_ITEM"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      }
+    ],
+    "beginCondComb": "LOGIC_AND",
+    "beginWay": "TALK_BEGIN_MANUAL",
+    "heroTalk": "TALK_HERO_LOCAL",
+    "id": 46711,
+    "initDialog": 4671101,
+    "nextRandomTalks": [],
+    "nextTalks": [],
+    "npcId": [
+      1479
+    ],
+    "performCfg": "QuestDialogue/WQ/Mengde_467/Q46711",
+    "priority": 5,
+    "questId": 467,
+    "showRandomTalkCount": 0
+  },
+  {
+    "checkActionAfter": false,
+    "crowdLOD0List": [],
+    "decoratorID": 0,
+    "disableTalkReview": false,
+    "dontBlockDaily": false,
+    "enableCameraDisplacement": false,
+    "extraLoadMarkId": [],
+    "finishExec": [
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      },
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      }
+    ],
+    "forceNpcNotDestroy": false,
+    "heroRuleId": 0,
+    "ignoreDragonTalkRule": false,
+    "linkBehaviorGrpId": 0,
+    "loadType": "TALK_NORMAL_QUEST",
+    "lockGameTime": false,
+    "lowPriority": false,
+    "newTalkFinishTime": false,
+    "onlyQuestNpc": false,
+    "participantId": [],
+    "prePerformCfg": "",
+    "questIdleTalk": false,
+    "randomTalkPos": 0,
+    "randomTalkPriorityList": [],
+    "removeDuplicatedRandomTalk": false,
+    "stayFreeStyle": false,
+    "talkMarkHideList": [],
+    "talkMarkType": "TALK_MARK_NONE",
+    "activeMode": "PLAY_MODE_SINGLE",
+    "beginCond": [
+      {
+        "param": [
+          "46703",
+          "2",
+          ""
+        ],
+        "type": "QUEST_COND_STATE_EQUAL"
+      },
+      {
+        "param": [
+          "108013",
+          "1",
+          ""
+        ],
+        "type": "QUEST_COND_PACK_HAVE_ITEM"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      }
+    ],
+    "beginCondComb": "LOGIC_AND",
+    "beginWay": "TALK_BEGIN_MANUAL",
+    "heroTalk": "TALK_HERO_LOCAL",
+    "id": 46712,
+    "initDialog": 4671201,
+    "nextRandomTalks": [],
+    "nextTalks": [],
+    "npcId": [
+      1479
+    ],
+    "performCfg": "QuestDialogue/WQ/Mengde_467/Q46712",
+    "priority": 5,
+    "questId": 467,
+    "showRandomTalkCount": 0
+  },
+  {
+    "checkActionAfter": false,
+    "crowdLOD0List": [],
+    "decoratorID": 0,
+    "disableTalkReview": false,
+    "dontBlockDaily": false,
+    "enableCameraDisplacement": false,
+    "extraLoadMarkId": [],
+    "finishExec": [
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      },
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      }
+    ],
+    "forceNpcNotDestroy": false,
+    "heroRuleId": 0,
+    "ignoreDragonTalkRule": false,
+    "linkBehaviorGrpId": 0,
+    "loadType": "TALK_NORMAL_QUEST",
+    "lockGameTime": false,
+    "lowPriority": false,
+    "newTalkFinishTime": false,
+    "onlyQuestNpc": false,
+    "participantId": [],
+    "prePerformCfg": "",
+    "questIdleTalk": false,
+    "randomTalkPos": 0,
+    "randomTalkPriorityList": [],
+    "removeDuplicatedRandomTalk": false,
+    "stayFreeStyle": false,
+    "talkMarkHideList": [],
+    "talkMarkType": "TALK_MARK_NONE",
+    "activeMode": "PLAY_MODE_SINGLE",
+    "beginCond": [
+      {
+        "param": [
+          "46703",
+          "2",
+          ""
+        ],
+        "type": "QUEST_COND_STATE_EQUAL"
+      },
+      {
+        "param": [
+          "108014",
+          "1",
+          ""
+        ],
+        "type": "QUEST_COND_PACK_HAVE_ITEM"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      }
+    ],
+    "beginCondComb": "LOGIC_AND",
+    "beginWay": "TALK_BEGIN_MANUAL",
+    "heroTalk": "TALK_HERO_LOCAL",
+    "id": 46713,
+    "initDialog": 4671301,
+    "nextRandomTalks": [],
+    "nextTalks": [],
+    "npcId": [
+      1479
+    ],
+    "performCfg": "QuestDialogue/WQ/Mengde_467/Q46713",
+    "priority": 5,
+    "questId": 467,
+    "showRandomTalkCount": 0
+  },
+  {
+    "checkActionAfter": false,
+    "crowdLOD0List": [],
+    "decoratorID": 0,
+    "disableTalkReview": false,
+    "dontBlockDaily": false,
+    "enableCameraDisplacement": false,
+    "extraLoadMarkId": [],
+    "finishExec": [
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      },
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      }
+    ],
+    "forceNpcNotDestroy": false,
+    "heroRuleId": 0,
+    "ignoreDragonTalkRule": false,
+    "linkBehaviorGrpId": 0,
+    "loadType": "TALK_NORMAL_QUEST",
+    "lockGameTime": false,
+    "lowPriority": false,
+    "newTalkFinishTime": false,
+    "onlyQuestNpc": false,
+    "participantId": [],
+    "prePerformCfg": "",
+    "questIdleTalk": false,
+    "randomTalkPos": 0,
+    "randomTalkPriorityList": [],
+    "removeDuplicatedRandomTalk": false,
+    "stayFreeStyle": false,
+    "talkMarkHideList": [],
+    "talkMarkType": "TALK_MARK_NONE",
+    "activeMode": "PLAY_MODE_SINGLE",
+    "beginCond": [
+      {
+        "param": [
+          "46703",
+          "2",
+          ""
+        ],
+        "type": "QUEST_COND_STATE_EQUAL"
+      },
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      }
+    ],
+    "beginCondComb": "LOGIC_NONE",
+    "beginWay": "TALK_BEGIN_NONE",
+    "heroTalk": "TALK_HERO_LOCAL",
+    "id": 46708,
+    "initDialog": 4670801,
+    "nextRandomTalks": [],
+    "nextTalks": [],
+    "npcId": [
+      1479
+    ],
+    "performCfg": "",
+    "priority": 3,
+    "questId": 467,
+    "showRandomTalkCount": 0
+  },
+  {
+    "checkActionAfter": false,
+    "crowdLOD0List": [],
+    "decoratorID": 0,
+    "disableTalkReview": false,
+    "dontBlockDaily": false,
+    "enableCameraDisplacement": false,
+    "extraLoadMarkId": [],
+    "finishExec": [
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      },
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      }
+    ],
+    "forceNpcNotDestroy": false,
+    "heroRuleId": 0,
+    "ignoreDragonTalkRule": false,
+    "linkBehaviorGrpId": 0,
+    "loadType": "TALK_NORMAL_QUEST",
+    "lockGameTime": false,
+    "lowPriority": false,
+    "newTalkFinishTime": false,
+    "onlyQuestNpc": false,
+    "participantId": [],
+    "prePerformCfg": "",
+    "questIdleTalk": false,
+    "randomTalkPos": 0,
+    "randomTalkPriorityList": [],
+    "removeDuplicatedRandomTalk": false,
+    "stayFreeStyle": false,
+    "talkMarkHideList": [],
+    "talkMarkType": "TALK_MARK_NONE",
+    "activeMode": "PLAY_MODE_SINGLE",
+    "beginCond": [
+      {
+        "param": [
+          "46703",
+          "2",
+          ""
+        ],
+        "type": "QUEST_COND_STATE_EQUAL"
+      },
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      }
+    ],
+    "beginCondComb": "LOGIC_NONE",
+    "beginWay": "TALK_BEGIN_NONE",
+    "heroTalk": "TALK_HERO_LOCAL",
+    "id": 46709,
+    "initDialog": 4670901,
+    "nextRandomTalks": [],
+    "nextTalks": [],
+    "npcId": [
+      1479
+    ],
+    "performCfg": "",
+    "priority": 3,
+    "questId": 467,
+    "showRandomTalkCount": 0
+  },
+  {
+    "checkActionAfter": false,
+    "crowdLOD0List": [],
+    "decoratorID": 0,
+    "disableTalkReview": false,
+    "dontBlockDaily": false,
+    "enableCameraDisplacement": false,
+    "extraLoadMarkId": [],
+    "finishExec": [
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      },
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "TALK_EXEC_NONE"
+      }
+    ],
+    "forceNpcNotDestroy": false,
+    "heroRuleId": 0,
+    "ignoreDragonTalkRule": false,
+    "linkBehaviorGrpId": 0,
+    "loadType": "TALK_NORMAL_QUEST",
+    "lockGameTime": false,
+    "lowPriority": false,
+    "newTalkFinishTime": false,
+    "onlyQuestNpc": false,
+    "participantId": [],
+    "prePerformCfg": "",
+    "questIdleTalk": false,
+    "randomTalkPos": 0,
+    "randomTalkPriorityList": [],
+    "removeDuplicatedRandomTalk": false,
+    "stayFreeStyle": false,
+    "talkMarkHideList": [],
+    "talkMarkType": "TALK_MARK_NONE",
+    "activeMode": "PLAY_MODE_SINGLE",
+    "beginCond": [
+      {
+        "param": [
+          "46703",
+          "2",
+          ""
+        ],
+        "type": "QUEST_COND_STATE_EQUAL"
+      },
+      {
+        "param": [
+          "",
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      },
+      {
+        "param": [
+          "",
+          ""
+        ],
+        "type": "QUEST_COND_NONE"
+      }
+    ],
+    "beginCondComb": "LOGIC_NONE",
+    "beginWay": "TALK_BEGIN_NONE",
+    "heroTalk": "TALK_HERO_LOCAL",
+    "id": 46710,
+    "initDialog": 4671001,
+    "nextRandomTalks": [],
+    "nextTalks": [],
+    "npcId": [
+      1479
+    ],
+    "performCfg": "",
+    "priority": 3,
+    "questId": 467,
+    "showRandomTalkCount": 0
+  }
+]

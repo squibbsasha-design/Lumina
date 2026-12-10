@@ -1,0 +1,44 @@
+{
+  "normalizedQuestDefinition": true,
+  "mainQuestExcelRow": true,
+  "questExcelRows": 6,
+  "expectedSubQuestRows": 6,
+  "allSubQuestRowsPresent": true,
+  "referencedTalkIds": [
+    35601,
+    35604
+  ],
+  "talkRowsFound": [
+    35601,
+    35604
+  ],
+  "allTalkRowsPresent": true,
+  "referencedRewardIds": [
+    100356
+  ],
+  "rewardRowsFound": [
+    100356
+  ],
+  "allRewardRowsPresent": true,
+  "referencedTextMapHashes": 21,
+  "localizedEnglishHashesFound": 6,
+  "allEnglishTextHashesPresent": false,
+  "questTypesUsed": [
+    "QUEST_COND_STATE_EQUAL",
+    "QUEST_CONTENT_COMPLETE_TALK",
+    "QUEST_CONTENT_FINISH_PLOT",
+    "QUEST_CONTENT_TRIGGER_FIRE",
+    "QUEST_EXEC_SET_IS_FLYABLE"
+  ],
+  "missingServerHandlers": [],
+  "explicitSceneGroupIds": [],
+  "sceneScriptsFound": [],
+  "actorLuaPath": "Actor/Quest/AQ356",
+  "actorLuaIncluded": false,
+  "captureTimelineIncluded": true,
+  "notes": [
+    "Actor/Quest Lua and client performance/cutscene assets are not present in LunaGC's server resource tree.",
+    "Talk rows describe server talk entry points; full rendered dialogue/cutscene content remains client-side.",
+    "A data-complete quest can still fail at runtime when LunaGC lacks a referenced condition, content, exec, or scene-script handler."
+  ]
+}

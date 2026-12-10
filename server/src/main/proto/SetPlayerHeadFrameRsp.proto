@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SetPlayerHeadFrameRspOuterClass";
+
+import "ProfilePicture.proto";
+
+// Shaped like SetPlayerHeadImageRsp, which carries the same ProfilePicture back - only the field
+// numbers differ, as they do between every message in this dump.
+message SetPlayerHeadFrameRsp {
+	int32 retcode = 7;
+	ProfilePicture profile_picture = 15;
+}

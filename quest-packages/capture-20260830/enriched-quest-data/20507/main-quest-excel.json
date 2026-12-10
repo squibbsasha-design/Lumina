@@ -1,0 +1,39 @@
+{
+  "ACMCELNJBOI": false,
+  "activeMode": "PLAY_MODE_SINGLE",
+  "activityId": 0,
+  "BDFEIMKNJOO": [
+    {
+      "actionType": "NONE",
+      "id": 0
+    }
+  ],
+  "chapterId": 0,
+  "CPLFJDCHPJB": "QUEST_PAUSE_RES_DESTROY_NONE",
+  "descTextMapHash": 2302780591,
+  "DFLNMDFOEML": false,
+  "GFEJBFMDJKF": 0,
+  "id": 20507,
+  "IIOLJKAHGMN": "",
+  "JDPGEHPMEND": 0,
+  "luaPath": "Actor/Quest/IQ20507",
+  "mainQuestTag": "MAINQUEST_TAG_NONE",
+  "NBFONMEMCHM": false,
+  "PLGENLDOAIH": [],
+  "recommendLevel": 0,
+  "repeatable": false,
+  "resId": 0,
+  "rewardIdList": [],
+  "series": 0,
+  "showRedPoint": false,
+  "showType": "QUEST_HIDDEN",
+  "specialShowCondIdList": [],
+  "specialShowQuestId": 0,
+  "specialShowRewardId": [],
+  "suggestTrackMainQuestList": [],
+  "suggestTrackOutOfOrder": false,
+  "taskID": 0,
+  "titleTextMapHash": 1312342369,
+  "type": "WQ",
+  "unlockDescTextMapHash": 4016839731
+}

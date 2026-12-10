@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PushTipsDataOuterClass";
+
+// One entry of the Archive's Tutorials/Enemies list, and whether the player has read it.
+// Field numbers come from the 7.0 dump; the state values are the usual three.
+message PushTipsData {
+	enum PushTipsState {
+		PUSH_TIPS_STATE_INVALID = 0;
+		PUSH_TIPS_STATE_UNREAD = 1;
+		PUSH_TIPS_STATE_READ = 2;
+	}
+	uint32 push_tips_id = 7;
+	PushTipsState state = 12;
+}

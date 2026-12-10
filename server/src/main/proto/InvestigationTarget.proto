@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "InvestigationTargetOuterClass";
+
+// One task inside a handbook chapter. The client names a target by the quest behind it.
+message InvestigationTarget {
+	enum InvestigationTargetState {
+		INVESTIGATION_TARGET_STATE_INVALID = 0;
+		INVESTIGATION_TARGET_STATE_IN_PROGRESS = 1;
+		INVESTIGATION_TARGET_STATE_COMPLETE = 2;
+		INVESTIGATION_TARGET_STATE_REWARD_TAKEN = 3;
+	}
+
+	uint32 quest_id = 5;
+	uint32 progress = 7;
+	uint32 investigation_id = 9;
+	uint32 total_progress = 13;
+	InvestigationTargetState state = 15;
+}

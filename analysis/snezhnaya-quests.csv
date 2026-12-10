@@ -1,0 +1,76 @@
+﻿kind,chapter_id,chapter,main_quest_id,title (blank = no English text),steps,first_step,start_command
+Archon,1700,,7012,,58,701240,/quest add 701240
+Archon,1701,,7007,Winter's Mysterious Silence,15,700701,/quest add 700701
+Archon,1701,,7008,Wraith's Nocturne,19,700801,/quest add 700801
+Archon,1701,,7009,Mistilteinn,26,700901,/quest add 700901
+World,,,70120,,15,7012001,/quest add 7012001
+World,,,70150,,2,7015001,/quest add 7015001
+World,,,77016,,6,7701601,/quest add 7701601
+World,,,77017,,6,7701701,/quest add 7701701
+World,,,77106,,2,7710601,/quest add 7710601
+World,,,77121,,9,7712101,/quest add 7712101
+World,,,77127,,6,7712701,/quest add 7712701
+World,,,77147,,4,7714701,/quest add 7714701
+World,,,77149,,2,7714901,/quest add 7714901
+World,,,77151,,4,7715101,/quest add 7715101
+World,,,77159,,5,7715901,/quest add 7715901
+World,,,77161,,10,7716105,/quest add 7716105
+World,,,77162,,3,7716203,/quest add 7716203
+World,,,77167,,11,7716708,/quest add 7716708
+World,,,77168,,1,7716801,/quest add 7716801
+World,,,77170,,19,7717001,/quest add 7717001
+World,,,77175,,4,7717501,/quest add 7717501
+World,,,77184,,3,7718401,/quest add 7718401
+World,,,77186,,3,7718603,/quest add 7718603
+World,,,77189,,1,7718901,/quest add 7718901
+World,,,77196,,3,7719601,/quest add 7719601
+World,,,77197,,1,7719701,/quest add 7719701
+World,,,77198,,3,7719801,/quest add 7719801
+World,,,77203,,4,7720301,/quest add 7720301
+World,,,77207,,3,7720701,/quest add 7720701
+World,,,77213,,9,7721301,/quest add 7721301
+World,,,77214,,4,7721401,/quest add 7721401
+World,,,77217,,3,7721701,/quest add 7721701
+World,,,77218,,3,7721801,/quest add 7721801
+World,,,77219,,3,7721901,/quest add 7721901
+World,,,77222,,2,7722201,/quest add 7722201
+World,,,77240,,11,7724011,/quest add 7724011
+World,,,77243,,8,7724301,/quest add 7724301
+World,,,77244,,3,7724401,/quest add 7724401
+World,,,77245,,2,7724501,/quest add 7724501
+World,,,77501,Adventurers of Teyvat: Grand Showdown!,3,7750101,/quest add 7750101
+World,,,77505,A Promise to Share Our Tips...,1,7750501,/quest add 7750501
+World,,,77511,"Paimon's ""Driyosh"" Way of Solving Problems",2,7751101,/quest add 7751101
+World,,,77512,,1,7751201,/quest add 7751201
+World,,,77513,,1,7751301,/quest add 7751301
+World,,,77516,,1,7751601,/quest add 7751601
+World,,,77650,Hunter on the Snowfields,26,7765001,/quest add 7765001
+World,,,77653,Remnants of the Shadow Realm,1,7765301,/quest add 7765301
+World,,,77655,Remnants of the Shadow Realm,5,7765505,/quest add 7765505
+World,,,77657,A Special Selection,1,7765701,/quest add 7765701
+World,,,77660,Looming Shadows: Part III,7,7766004,/quest add 7766004
+World,,,77663,Looming Shadows: Part VI,7,7766304,/quest add 7766304
+World,,,77670,Newcomers in the Snow,5,7767004,/quest add 7767004
+World,,,77674,A Grueling Combat Simulation,1,7767401,/quest add 7767401
+World,,,77676,Another Horizon of Adventure,1,7767601,/quest add 7767601
+World,,,77695,,2,7769501,/quest add 7769501
+World,,,77800,,2,7780001,/quest add 7780001
+World,,,77900,,1,7790001,/quest add 7790001
+World,,,77902,,1,7790201,/quest add 7790201
+World,10187,,77104,Through the Gates of Ivory,23,7710428,/quest add 7710428
+World,10187,,77131,House of the Soulless,13,7713101,/quest add 7713101
+World,10188,,77160,An Ark That Used to Be a Soul,32,7716024,/quest add 7716024
+World,10255,,77102,Forbidding Doors of Melancholy,44,7710201,/quest add 7710201
+World,10255,,77110,Back on One's Feet,14,7711001,/quest add 7711001
+World,10255,,77111,To Rest in a Forgotten Field,6,7711105,/quest add 7711105
+World,10255,,77116,"Transplanted From ""Yesterday"" to ""Tomorrow""",11,7711601,/quest add 7711601
+World,10282,,77100,To Gaze Upon the Dreaming Pale Crown,33,7710001,/quest add 7710001
+World,10282,,77101,"The Stone Beasts, Like Ghouls Seated",24,7710123,/quest add 7710123
+World,10283,,77142,Burn the Storehouses and the Stables,16,7714201,/quest add 7714201
+World,10284,,77002,Variations on Belyi and Chernyi: Schedule,2,7700201,/quest add 7700201
+World,10284,,77003,Variations on Belyi and Chernyi: Schedule,4,7700301,/quest add 7700301
+World,10284,,77007,Variations on Belyi and Chernyi: Schedule,2,7700701,/quest add 7700701
+World,10284,,77011,Variations on Belyi and Chernyi: Schedule,2,7701101,/quest add 7701101
+World,10284,,77012,Variations on Belyi and Chernyi: Schedule,4,7701201,/quest add 7701201
+World,10284,,77236,Variations on Belyi and Chernyi: Schedule,2,7723601,/quest add 7723601
+World,10284,,77237,Variations on Belyi and Chernyi: Schedule,2,7723701,/quest add 7723701

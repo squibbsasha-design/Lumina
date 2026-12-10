@@ -1,0 +1,205 @@
+package emu.grasscutter.game.managers.cooking;
+
+import emu.grasscutter.Grasscutter;
+import emu.grasscutter.data.GameData;
+import emu.grasscutter.data.common.ItemParamData;
+import emu.grasscutter.data.excels.ItemData;
+import emu.grasscutter.game.inventory.GameItem;
+import emu.grasscutter.game.player.*;
+import emu.grasscutter.game.props.ActionReason;
+import emu.grasscutter.net.proto.CookRecipeDataOuterClass;
+import emu.grasscutter.net.proto.PlayerCookArgsReqOuterClass.PlayerCookArgsReq;
+import emu.grasscutter.net.proto.PlayerCookReqOuterClass.PlayerCookReq;
+import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
+import emu.grasscutter.server.packet.send.*;
+import io.netty.util.internal.ThreadLocalRandom;
+import java.util.*;
+
+public class CookingManager extends BasePlayerManager {
+    private static final int MANUAL_PERFECT_COOK_QUALITY = 3;
+    private static Set<Integer> defaultUnlockedRecipies;
+
+    public CookingManager(Player player) {
+        super(player);
+    }
+
+    public static void initialize() {
+        // Initialize the set of recipies that are unlocked by default.
+        defaultUnlockedRecipies = new HashSet<>();
+
+        for (var recipe : GameData.getCookRecipeDataMap().values()) {
+            if (recipe.isDefaultUnlocked()) {
+                defaultUnlockedRecipies.add(recipe.getId());
+            }
+        }
+    }
+
+    /********************
+     * Unlocking for recipies.
+     ********************/
+    public boolean unlockRecipe(int id) {
+        if (this.player.getUnlockedRecipies().containsKey(id)) {
+            return false; // Recipe already unlocked
+        }
+        // Tell the client that this blueprint is now unlocked and add the unlocked item to the player.
+        this.player.getUnlockedRecipies().put(id, 0);
+        this.player.sendPacket(new PacketCookRecipeDataNotify(id));
+
+        return true;
+    }
+
+    /********************
+     * Perform cooking.
+     ********************/
+    private double getSpecialtyChance(ItemData cookedItem) {
+        // Chances taken from the Wiki.
+        return switch (cookedItem.getRankLevel()) {
+            case 1 -> 0.25;
+            case 2 -> 0.2;
+            case 3 -> 0.15;
+            default -> 0;
+        };
+    }
+
+    public void handlePlayerCookReq(PlayerCookReq req) {
+        // Get info from the request.
+        int recipeId = req.getRecipeId();
+        // qte_quality and cook_count are unnamed in the 7.0 dump and PlayerCookReq has four
+        // indistinguishable uint32s, so neither can be read. Assume a single perfect dish.
+        int quality = 0;
+        int count = 1;
+        int avatar = req.getAssistAvatar();
+
+        // Get recipe data.
+        var recipeData = GameData.getCookRecipeDataMap().get(recipeId);
+        if (recipeData == null) {
+            this.player.sendPacket(new PacketPlayerCookRsp(Retcode.RET_FAIL));
+            return;
+        }
+
+        // Get proficiency for player.
+        int proficiency = this.player.getUnlockedRecipies().getOrDefault(recipeId, 0);
+
+        // Try consuming materials.
+        boolean success =
+                player.getInventory().payItems(recipeData.getIngredients(), count, ActionReason.Cook);
+        if (!success) {
+            this.player.sendPacket(new PacketPlayerCookRsp(Retcode.RET_FAIL));
+            return; // Without this the dish was handed over anyway, ingredients or not.
+        }
+
+        // Get result item information.
+        //
+        // Most recipes carry all three tiers - suspicious, normal, delicious - but 25 of the 281
+        // stop short, leaving the tier we want holding item id 0. Asking for it blindly handed a
+        // null ItemData to getSpecialtyChance and threw, and because the ingredients were already
+        // paid for by then the player lost them and the client dropped back to the start with
+        // nothing. Walk down from the requested quality to the best tier that really has an item.
+        var outputs = recipeData.getQualityOutputs();
+        int qualityIndex = quality == 0 ? 2 : quality - 1;
+
+        ItemParamData resultParam = null;
+        ItemData resultItemData = null;
+        for (int i = Math.min(qualityIndex, outputs.size() - 1); i >= 0; i--) {
+            var candidate = outputs.get(i);
+            if (candidate == null || candidate.getItemId() == 0) continue;
+            var candidateData = GameData.getItemDataMap().get(candidate.getItemId());
+            if (candidateData == null) continue;
+            resultParam = candidate;
+            resultItemData = candidateData;
+            break;
+        }
+
+        if (resultParam == null) {
+            Grasscutter.getLogger()
+                    .warn("Recipe {} has no usable output item; cooking aborted.", recipeId);
+            this.player.sendPacket(new PacketPlayerCookRsp(Retcode.RET_FAIL));
+            return;
+        }
+
+        // Handle character's specialties.
+        int specialtyCount = 0;
+        double specialtyChance = this.getSpecialtyChance(resultItemData);
+
+        var bonusData = GameData.getCookBonusDataMap().get(avatar);
+        if (bonusData != null && recipeId == bonusData.getRecipeId()) {
+            // Roll for specialy replacements.
+            for (int i = 0; i < count; i++) {
+                if (ThreadLocalRandom.current().nextDouble() <= specialtyChance) {
+                    specialtyCount++;
+                }
+            }
+        }
+
+        // Obtain results.
+        List<GameItem> cookResults = new ArrayList<>();
+
+        int normalCount = count - specialtyCount;
+        GameItem cookResultNormal = new GameItem(resultItemData, resultParam.getCount() * normalCount);
+        cookResults.add(cookResultNormal);
+        this.player.getInventory().addItem(cookResultNormal);
+
+        if (specialtyCount > 0) {
+            ItemData specialtyItemData = GameData.getItemDataMap().get(bonusData.getReplacementItemId());
+            GameItem cookResultSpecialty =
+                    new GameItem(specialtyItemData, resultParam.getCount() * specialtyCount);
+            cookResults.add(cookResultSpecialty);
+            this.player.getInventory().addItem(cookResultSpecialty);
+        }
+
+        // Increase player proficiency, if this was a manual perfect cook.
+        if (quality == MANUAL_PERFECT_COOK_QUALITY) {
+            proficiency = Math.min(proficiency + 1, recipeData.getMaxProficiency());
+            this.player.getUnlockedRecipies().put(recipeId, proficiency);
+        }
+
+        // Send response.
+        this.player.sendPacket(
+                new PacketPlayerCookRsp(cookResults, quality, count, recipeId, proficiency));
+    }
+
+    /********************
+     * Cooking arguments.
+     ********************/
+    public void handleCookArgsReq(PlayerCookArgsReq req) {
+        this.player.sendPacket(new PacketPlayerCookArgsRsp());
+    }
+
+    /********************
+     * Notify unlocked recipies.
+     ********************/
+    private void addDefaultUnlocked() {
+        // Get recipies that are already unlocked.
+        var unlockedRecipies = this.player.getUnlockedRecipies();
+
+        // Get recipies that should be unlocked by default but aren't.
+        var additionalRecipies = new HashSet<>(defaultUnlockedRecipies);
+        additionalRecipies.removeAll(unlockedRecipies.keySet());
+
+        // Add them to the player.
+        for (int id : additionalRecipies) {
+            unlockedRecipies.put(id, 0);
+        }
+    }
+
+    public void sendCookDataNotify() {
+        // Default unlocked recipes to player if they don't have them yet.
+        this.addDefaultUnlocked();
+
+        // Get unlocked recipes.
+        var unlockedRecipes = this.player.getUnlockedRecipies();
+
+        // Construct CookRecipeData protos.
+        List<CookRecipeDataOuterClass.CookRecipeData> data = new ArrayList<>();
+        unlockedRecipes.forEach(
+                (recipeId, proficiency) ->
+                        data.add(
+                                CookRecipeDataOuterClass.CookRecipeData.newBuilder()
+                                        .setRecipeId(recipeId)
+                                        .setProficiency(proficiency)
+                                        .build()));
+
+        // Send packet.
+        this.player.sendPacket(new PacketCookDataNotify(data));
+    }
+}

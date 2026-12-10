@@ -1,0 +1,325 @@
+[
+  {
+    "json_file": "355.json",
+    "subId": 35501,
+    "mainId": 355,
+    "order": 1,
+    "descTextMapHash": 1480972647,
+    "stepDescTextMapHash": 2424771631,
+    "guideTipsTextMapHash": 2634426023,
+    "acceptCond": [
+      {
+        "type": "QUEST_COND_STATE_EQUAL",
+        "param": [
+          35311,
+          3
+        ],
+        "param_str": ""
+      }
+    ],
+    "finishCond": [
+      {
+        "type": "QUEST_CONTENT_FINISH_PLOT",
+        "param": [
+          36101,
+          0
+        ],
+        "param_str": ""
+      }
+    ],
+    "failCond": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ],
+    "guide": {
+      "type": "QUEST_GUIDE_LOCATION",
+      "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+      "param": [
+        "Q301WendyPlay"
+      ],
+      "guideScene": 3
+    },
+    "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+    "finishExec": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ],
+    "failExec": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ],
+    "beginExec": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ]
+  },
+  {
+    "json_file": "355.json",
+    "subId": 35502,
+    "mainId": 355,
+    "order": 2,
+    "descTextMapHash": 3003853399,
+    "stepDescTextMapHash": 3728775671,
+    "guideTipsTextMapHash": 1913042687,
+    "acceptCondComb": "LOGIC_AND",
+    "acceptCond": [
+      {
+        "type": "QUEST_COND_STATE_EQUAL",
+        "param": [
+          35501,
+          3
+        ],
+        "param_str": ""
+      },
+      {
+        "type": "QUEST_COND_STATE_EQUAL",
+        "param": [
+          36101,
+          3
+        ],
+        "param_str": ""
+      }
+    ],
+    "finishCond": [
+      {
+        "type": "QUEST_CONTENT_TRIGGER_FIRE",
+        "param": [
+          1022,
+          0
+        ],
+        "param_str": ""
+      }
+    ],
+    "failCond": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ],
+    "guide": {
+      "type": "QUEST_GUIDE_LOCATION",
+      "autoGuide": "QUEST_GUIDE_AUTO_DISABLE",
+      "param": [
+        "Q355Stone"
+      ],
+      "guideScene": 3
+    },
+    "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+    "finishExec": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ],
+    "failExec": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ],
+    "beginExec": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ]
+  },
+  {
+    "json_file": "355.json",
+    "subId": 35503,
+    "mainId": 355,
+    "order": 3,
+    "descTextMapHash": 2752259839,
+    "stepDescTextMapHash": 3221389439,
+    "guideTipsTextMapHash": 4165242639,
+    "acceptCond": [
+      {
+        "type": "QUEST_COND_STATE_EQUAL",
+        "param": [
+          35502,
+          3
+        ],
+        "param_str": ""
+      }
+    ],
+    "finishCond": [
+      {
+        "type": "QUEST_CONTENT_COMPLETE_TALK",
+        "param": [
+          35507,
+          0
+        ],
+        "param_str": ""
+      }
+    ],
+    "failCond": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ],
+    "guide": {
+      "type": "QUEST_GUIDE_NPC",
+      "param": [
+        "1005"
+      ],
+      "guideScene": 3,
+      "guideStyle": "QUEST_GUIDE_STYLE_TARGET",
+      "guideLayer": "QUEST_GUIDE_LAYER_SCENE"
+    },
+    "isRewind": true,
+    "finishExec": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ],
+    "failExec": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ],
+    "beginExec": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ]
+  },
+  {
+    "json_file": "355.json",
+    "subId": 35504,
+    "mainId": 355,
+    "order": 4,
+    "descTextMapHash": 2764279735,
+    "stepDescTextMapHash": 970719231,
+    "guideTipsTextMapHash": 3578343911,
+    "acceptCond": [
+      {
+        "type": "QUEST_COND_STATE_EQUAL",
+        "param": [
+          35503,
+          3
+        ],
+        "param_str": ""
+      }
+    ],
+    "finishCond": [
+      {
+        "type": "QUEST_CONTENT_OBTAIN_ITEM",
+        "param": [
+          100135,
+          0
+        ],
+        "param_str": ""
+      }
+    ],
+    "failCond": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ],
+    "guide": {
+      "type": "QUEST_GUIDE_LOCATION",
+      "param": [
+        "Q355Stone2"
+      ],
+      "guideScene": 3,
+      "guideStyle": "QUEST_GUIDE_STYLE_TARGET",
+      "guideLayer": "QUEST_GUIDE_LAYER_UI"
+    },
+    "isRewind": true,
+    "finishExec": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ],
+    "failExec": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ],
+    "beginExec": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ]
+  },
+  {
+    "json_file": "355.json",
+    "subId": 35505,
+    "mainId": 355,
+    "order": 5,
+    "descTextMapHash": 4123189991,
+    "stepDescTextMapHash": 562150719,
+    "guideTipsTextMapHash": 3108721119,
+    "acceptCond": [
+      {
+        "type": "QUEST_COND_STATE_EQUAL",
+        "param": [
+          35504,
+          3
+        ],
+        "param_str": ""
+      }
+    ],
+    "finishCond": [
+      {
+        "type": "QUEST_CONTENT_COMPLETE_TALK",
+        "param": [
+          35506,
+          0
+        ],
+        "param_str": ""
+      }
+    ],
+    "failCond": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ],
+    "guide": {
+      "type": "QUEST_GUIDE_NPC",
+      "param": [
+        "1005"
+      ],
+      "guideScene": 3,
+      "guideStyle": "QUEST_GUIDE_STYLE_TARGET",
+      "guideLayer": "QUEST_GUIDE_LAYER_SCENE"
+    },
+    "finishParent": true,
+    "isRewind": true,
+    "finishExec": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ],
+    "failExec": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ],
+    "beginExec": [
+      {
+        "param": [],
+        "param_str": ""
+      }
+    ]
+  }
+]

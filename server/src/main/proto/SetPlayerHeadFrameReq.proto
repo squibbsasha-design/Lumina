@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SetPlayerHeadFrameReqOuterClass";
+
+// Field number from the 7.0 dump, cross-checked against the opcode table (4161).
+message SetPlayerHeadFrameReq {
+	uint32 profile_frame_id = 15;
+}

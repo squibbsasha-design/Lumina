@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SetWidgetSlotReqOuterClass";
+
+import "WidgetSlotOp.proto";
+import "WidgetSlotTag.proto";
+
+message SetWidgetSlotReq {
+	WidgetSlotOp op = 6;
+	uint32 material_id = 8;
+	// 7.0 dump NPGANMLHBGA field 13 (GPNLICDMAJI = WidgetSlotTag). Renewed reads it as tag_list.
+	repeated WidgetSlotTag tag_list = 13;
+}

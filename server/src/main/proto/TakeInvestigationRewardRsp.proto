@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "TakeInvestigationRewardRspOuterClass";
+
+message TakeInvestigationRewardRsp {
+	uint32 id = 1;
+	int32 retcode = 14;
+}

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SaveMainCoopReqOuterClass";
+
+// CmdId: 6957
+// Sent as a Hangout Event plays: the point the player has just reached, and the state of the
+// hangout at that moment. Field names the 7.0 dump leaves obfuscated are kept as they are there;
+// save_point_id, id and self_confidence are known from MainCoop, which uses the same symbols.
+message SaveMainCoopReq {
+	uint32 save_point_id = 4;
+	uint32 id = 7;
+	uint32 self_confidence = 8;
+	map<uint32, int32> HONMHLPABBF = 9;
+	map<uint32, int32> KAFJENECJNC = 14;
+}

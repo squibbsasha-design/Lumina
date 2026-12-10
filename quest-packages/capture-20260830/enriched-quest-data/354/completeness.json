@@ -1,0 +1,55 @@
+{
+  "normalizedQuestDefinition": true,
+  "mainQuestExcelRow": true,
+  "questExcelRows": 5,
+  "expectedSubQuestRows": 5,
+  "allSubQuestRowsPresent": true,
+  "referencedTalkIds": [
+    35404
+  ],
+  "talkRowsFound": [
+    35404
+  ],
+  "allTalkRowsPresent": true,
+  "referencedRewardIds": [
+    100354
+  ],
+  "rewardRowsFound": [
+    100354
+  ],
+  "allRewardRowsPresent": true,
+  "referencedTextMapHashes": 18,
+  "localizedEnglishHashesFound": 7,
+  "allEnglishTextHashesPresent": false,
+  "questTypesUsed": [
+    "QUEST_COND_STATE_EQUAL",
+    "QUEST_CONTENT_COMPLETE_TALK",
+    "QUEST_CONTENT_FINISH_PLOT",
+    "QUEST_CONTENT_LUA_NOTIFY",
+    "QUEST_CONTENT_TRIGGER_FIRE",
+    "QUEST_EXEC_NOTIFY_GROUP_LUA"
+  ],
+  "missingServerHandlers": [],
+  "explicitSceneGroupIds": [
+    133003079,
+    133003439
+  ],
+  "sceneScriptsFound": [
+    {
+      "groupId": 133003079,
+      "file": "scene-scripts/Scene/3/scene3_group133003079.lua"
+    },
+    {
+      "groupId": 133003439,
+      "file": "scene-scripts/Scene/3/scene3_group133003439.lua"
+    }
+  ],
+  "actorLuaPath": "Actor/Quest/AQ354",
+  "actorLuaIncluded": false,
+  "captureTimelineIncluded": true,
+  "notes": [
+    "Actor/Quest Lua and client performance/cutscene assets are not present in LunaGC's server resource tree.",
+    "Talk rows describe server talk entry points; full rendered dialogue/cutscene content remains client-side.",
+    "A data-complete quest can still fail at runtime when LunaGC lacks a referenced condition, content, exec, or scene-script handler."
+  ]
+}

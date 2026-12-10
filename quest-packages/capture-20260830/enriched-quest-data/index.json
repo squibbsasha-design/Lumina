@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "packageType": "luna-enriched-quest-data",
+  "source": "Local LunaGC 7.0 resources plus sanitized packet timelines",
+  "quests": [
+    {
+      "parentQuestId": 354,
+      "type": "",
+      "subQuestCount": 5,
+      "talkCount": 1,
+      "rewardCount": 1,
+      "captureEventCount": 36,
+      "missingServerHandlers": [],
+      "allStaticRowsPresent": true,
+      "directory": "354"
+    },
+    {
+      "parentQuestId": 355,
+      "type": "",
+      "subQuestCount": 5,
+      "talkCount": 2,
+      "rewardCount": 1,
+      "captureEventCount": 24,
+      "missingServerHandlers": [],
+      "allStaticRowsPresent": true,
+      "directory": "355"
+    },
+    {
+      "parentQuestId": 356,
+      "type": "",
+      "subQuestCount": 6,
+      "talkCount": 2,
+      "rewardCount": 1,
+      "captureEventCount": 18,
+      "missingServerHandlers": [],
+      "allStaticRowsPresent": true,
+      "directory": "356"
+    },
+    {
+      "parentQuestId": 360,
+      "type": "",
+      "subQuestCount": 4,
+      "talkCount": 1,
+      "rewardCount": 1,
+      "captureEventCount": 28,
+      "missingServerHandlers": [],
+      "allStaticRowsPresent": true,
+      "directory": "360"
+    },
+    {
+      "parentQuestId": 467,
+      "type": "WQ",
+      "subQuestCount": 3,
+      "talkCount": 9,
+      "rewardCount": 1,
+      "captureEventCount": 21,
+      "missingServerHandlers": [],
+      "allStaticRowsPresent": true,
+      "directory": "467"
+    },
+    {
+      "parentQuestId": 20507,
+      "type": "WQ",
+      "subQuestCount": 2,
+      "talkCount": 0,
+      "rewardCount": 0,
+      "captureEventCount": 9,
+      "missingServerHandlers": [],
+      "allStaticRowsPresent": true,
+      "directory": "20507"
+    }
+  ],
+  "limitations": [
+    "This package provides static server quest data and observed runtime timelines, not redistributed client assets.",
+    "Actor Lua, performance/cutscene content, audio, models, and textures are not included.",
+    "Missing server handlers listed per quest require code implementation before the corresponding path is guaranteed playable."
+  ]
+}
